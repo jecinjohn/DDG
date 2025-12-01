@@ -14,7 +14,7 @@ fixIndex = [1;29;30;72;73;121;122;164;165;193;194;219;220;257;258;301;302;339;34
 
 temp = 1;
 consInd = zeros(3,1);
-for i = 1:size(fixIndex)
+for i = 1:size(fixIndex, 1)
     consInd(temp) = 3 * (fixIndex(i)-1) + 1;
     temp = temp + 1;
     consInd(temp) = 3 * (fixIndex(i)-1) + 2;
